@@ -1,17 +1,17 @@
 {
   "variants": {
+    "facing=down": {
+      "model": "itemcollectors:advanced_collector"
+    },
     "facing=east": {
       "model": "itemcollectors:advanced_collector",
       "x": 90,
       "y": 270
     },
-    "facing=down": {
-      "model": "itemcollectors:advanced_collector"
-    },
-    "facing=west": {
+    "facing=north": {
       "model": "itemcollectors:advanced_collector",
       "x": 90,
-      "y": 90
+      "y": 180
     },
     "facing=south": {
       "model": "itemcollectors:advanced_collector",
@@ -21,10 +21,10 @@
       "model": "itemcollectors:advanced_collector",
       "x": 180
     },
-    "facing=north": {
+    "facing=west": {
       "model": "itemcollectors:advanced_collector",
       "x": 90,
-      "y": 180
+      "y": 90
     }
   }
 }

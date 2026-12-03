@@ -1,7 +1,13 @@
 {
   "replace": false,
   "values": [
-    "itemcollectors:advanced_collector",
-    "itemcollectors:basic_collector"
+    {
+      "id": "itemcollectors:advanced_collector",
+      "required": true
+    },
+    {
+      "id": "itemcollectors:basic_collector",
+      "required": true
+    }
   ]
 }
