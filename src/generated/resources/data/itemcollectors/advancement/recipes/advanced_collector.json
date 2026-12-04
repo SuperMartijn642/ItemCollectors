@@ -19,7 +19,7 @@
     "has_the_recipe": {
       "trigger": "minecraft:recipe_unlocked",
       "conditions": {
-        "recipe": "itemcollectors:advanced_collector"
+        "recipes": "itemcollectors:advanced_collector"
       }
     },
     "recipe_condition": {
