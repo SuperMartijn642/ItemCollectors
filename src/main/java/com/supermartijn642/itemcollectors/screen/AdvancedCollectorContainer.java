@@ -1,8 +1,10 @@
 package com.supermartijn642.itemcollectors.screen;
 
+import com.supermartijn642.core.TextComponents;
 import com.supermartijn642.core.gui.BaseContainerType;
 import com.supermartijn642.core.gui.BlockEntityBaseContainer;
 import com.supermartijn642.core.gui.CustomSlot;
+import com.supermartijn642.core.gui.CustomSlotGroup;
 import com.supermartijn642.itemcollectors.CollectorBlockEntity;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.entity.player.Player;
@@ -22,12 +24,14 @@ public class AdvancedCollectorContainer extends BlockEntityBaseContainer<Collect
 
     @Override
     protected void addSlots(Player player, CollectorBlockEntity entity){
+        CustomSlotGroup filterGroup = CustomSlotGroup.create(TextComponents.translation("gui.itemcollectors.advanced_collector.filter").get(), CustomSlotGroup.TAB_ORDER_CONTAINER);
         for(int i = 0; i < 9; i++){
             int index = i;
             this.addSlot(CustomSlot.builder()
                 .position(8 + i * 18, 90)
                 .canInsertExtract(false)
                 .getter(() -> this.object.getFilterStack(index))
+                .group(filterGroup)
                 .build().getVanillaSlot()
             );
         }

@@ -15,7 +15,7 @@ import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
@@ -66,7 +66,7 @@ public class CollectorBlock extends BaseBlock implements EntityHoldingBlock {
     private final Supplier<Boolean> hasFilter;
 
     public CollectorBlock(Supplier<BaseBlockEntityType<?>> entityType, Supplier<Integer> maxRange, Supplier<Boolean> hasFilter){
-        super(false, BlockProperties.create().mapColor(MapColor.COLOR_BLACK).sound(SoundType.STONE).requiresCorrectTool().destroyTime(5).explosionResistance(1200));
+        super(false, BlockProperties.create().mapColor(MapColor.COLOR_BLACK).sound(BlockSoundSets.STONE).requiresCorrectTool().destroyTime(5).explosionResistance(1200));
         this.entityType = entityType;
         this.maxRange = maxRange;
         this.hasFilter = hasFilter;
