@@ -163,6 +163,10 @@ public class CollectorBlockEntity extends BaseBlockEntity implements TickableBlo
             this.dataChanged();
     }
 
+    public boolean hasFilter(){
+        return this.hasFilter.get();
+    }
+
     public ItemStack getFilterStack(int index){
         return this.filter.get(index);
     }
