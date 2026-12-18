@@ -115,7 +115,8 @@ public class CollectorBlockEntity extends BaseBlockEntity implements TickableBlo
     }
 
     public AABB getAffectedArea(){
-        return AABB.encapsulatingFullBlocks(this.worldPosition.offset(-this.rangeX, -this.rangeY, -this.rangeZ), this.worldPosition.offset(this.rangeX, this.rangeY, this.rangeZ));
+        int x = this.getRangeX(), y = this.getRangeY(), z = this.getRangeZ();
+        return AABB.encapsulatingFullBlocks(this.worldPosition.offset(-x, -y, -z), this.worldPosition.offset(x, y, z));
     }
 
     @SuppressWarnings("UnstableApiUsage")
@@ -130,34 +131,34 @@ public class CollectorBlockEntity extends BaseBlockEntity implements TickableBlo
     }
 
     public int getRangeX(){
-        return this.rangeX;
+        return Math.max(MIN_RANGE, Math.min(this.rangeX, this.maxRange.get()));
     }
 
     public void increaseRangeX(int amount){
         int old = this.rangeX;
-        this.rangeX = Math.min(Math.max(this.rangeX + amount, MIN_RANGE), this.maxRange.get());
+        this.rangeX = Math.min(Math.max(this.getRangeX() + amount, MIN_RANGE), this.maxRange.get());
         if(this.rangeX != old)
             this.dataChanged();
     }
 
     public int getRangeY(){
-        return this.rangeY;
+        return Math.max(MIN_RANGE, Math.min(this.rangeY, this.maxRange.get()));
     }
 
     public void increaseRangeY(int amount){
         int old = this.rangeY;
-        this.rangeY = Math.min(Math.max(this.rangeY + amount, MIN_RANGE), this.maxRange.get());
+        this.rangeY = Math.min(Math.max(this.getRangeY() + amount, MIN_RANGE), this.maxRange.get());
         if(this.rangeY != old)
             this.dataChanged();
     }
 
     public int getRangeZ(){
-        return this.rangeZ;
+        return Math.max(MIN_RANGE, Math.min(this.rangeZ, this.maxRange.get()));
     }
 
     public void increaseRangeZ(int amount){
         int old = this.rangeZ;
-        this.rangeZ = Math.min(Math.max(this.rangeZ + amount, MIN_RANGE), this.maxRange.get());
+        this.rangeZ = Math.min(Math.max(this.getRangeZ() + amount, MIN_RANGE), this.maxRange.get());
         if(this.rangeZ != old)
             this.dataChanged();
     }
