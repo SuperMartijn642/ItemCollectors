@@ -123,7 +123,7 @@ public class CollectorBlockEntity extends BaseBlockEntity implements TickableBlo
         if(!state.hasProperty(CollectorBlock.DIRECTION))
             return null;
         Direction direction = state.getValue(CollectorBlock.DIRECTION);
-        return this.level.getCapability(Capabilities.ItemHandler.BLOCK, this.worldPosition.relative(direction), null);
+        return this.level.getCapability(Capabilities.ItemHandler.BLOCK, this.worldPosition.relative(direction), direction.getOpposite());
     }
 
     public int getRangeX(){
