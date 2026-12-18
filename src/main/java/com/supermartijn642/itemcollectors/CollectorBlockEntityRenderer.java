@@ -51,6 +51,11 @@ public class CollectorBlockEntityRenderer implements CustomBlockEntityRenderer<C
         }
     }
 
+    @Override
+    public boolean shouldRenderOffScreen(){
+        return true;
+    }
+
     public static class State {
         boolean showArea;
         BlockPos pos;
