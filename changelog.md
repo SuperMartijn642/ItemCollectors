@@ -1,3 +1,11 @@
+### Item Collectors 1.1.13
+- Added French translations (thanks to programgames!)
+- Fixed modified clients being able to change collector settings from anywhere
+- Fixed collectors keeping a saved range above the configured maximum
+- Fixed Italian, Korean and Russian translations for the collector names
+- Fixed Italian show area button labels being swapped
+- Fixed the collector's area outline disappearing when the collector itself is out of view
+
 ## Update to Minecraft 26.3
 
 ### Item Collectors 1.1.12a
