@@ -33,4 +33,9 @@ public class CollectorBlockEntityRenderer implements CustomBlockEntityRenderer<C
             poseStack.popPose();
         }
     }
+
+    @Override
+    public boolean shouldRenderOffScreen(CollectorBlockEntity entity){
+        return true;
+    }
 }
