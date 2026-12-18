@@ -85,8 +85,7 @@ public class CollectorBlockEntity extends BaseBlockEntity implements TickableBlo
                         for(int slot = 0; slot < 9; slot++){
                             ItemStack filter = this.filter.get(slot);
                             if(!filter.isEmpty() &&
-                                (this.filterDurability ? ItemStack.areItemsEqual(filter, stack) : ItemStack.areItemsEqualIgnoreDurability(filter, stack)) &&
-                                ItemStack.areItemStackTagsEqual(filter, stack)){
+                                (this.filterDurability ? ItemStack.areItemsEqual(filter, stack) && ItemStack.areItemStackTagsEqual(filter, stack) : ItemStack.areItemsEqualIgnoreDurability(filter, stack))){
                                 matchesFilter = true;
                                 break;
                             }
