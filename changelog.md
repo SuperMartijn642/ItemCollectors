@@ -1,3 +1,11 @@
+### Item Collectors 1.1.13
+- Added French translations (thanks to programgames!)
+- Fixed modified clients being able to change collector settings from anywhere
+- Fixed collectors keeping a saved range above the configured maximum
+- Fixed Italian, Korean and Russian translations for the collector names
+- Fixed Italian show area button labels being swapped
+- Fixed the collector's area outline disappearing when the collector itself is out of view
+
 ### Item Collectors 1.1.12b
 - Added icon and banner images for new NeoForge 26.2.0.50-beta mod list
 
