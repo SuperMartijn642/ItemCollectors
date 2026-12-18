@@ -81,6 +81,7 @@ public class CollectorBlockEntity extends BaseBlockEntity implements TickableBlo
                     ItemStack stack = entity.getItem().copy();
                     if(stack.isEmpty())
                         continue;
+                    int originalCount = stack.getCount();
                     // Compare item stack against filter
                     if(this.hasFilter.get()){
                         boolean matchesFilter = false;
@@ -107,7 +108,8 @@ public class CollectorBlockEntity extends BaseBlockEntity implements TickableBlo
                             }
                         }
                     }
-                    entity.setItem(stack);
+                    if(stack.getCount() != originalCount)
+                        entity.setItem(stack);
                 }
             });
         }
