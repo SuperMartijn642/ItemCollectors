@@ -32,4 +32,9 @@ public class CollectorBlockEntityRenderer implements CustomBlockEntityRenderer<C
             GlStateManager.popMatrix();
         }
     }
+
+    @Override
+    public boolean shouldRenderOffScreen(CollectorBlockEntity entity){
+        return true;
+    }
 }
