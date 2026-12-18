@@ -1,8 +1,6 @@
 {
-  "block.itemcollectors.basic_collector": "Базовый сборщик предметов",
-  "block.itemcollectors.advanced_collector": "Продвинутый сборщик предметов",
-  "itemcollectors.basic_collector.info": "Собирает предметы в радиусе %d блоков",
-  "itemcollectors.advanced_collector.info": "Собирает предметы в радиусе %d блоков, имеет настраиваемый фильтр",
+  "itemcollectors.block.basic_collector": "Базовый сборщик предметов",
+  "itemcollectors.block.advanced_collector": "Продвинутый сборщик предметов",
   "gui.itemcollectors.basic_collector.range": "Радиус (%1$dx%2$dx%3$d)",
   "gui.itemcollectors.basic_collector.range.increase": "Увеличить радиус",
   "gui.itemcollectors.basic_collector.range.decrease": "Уменьшить радиус",
