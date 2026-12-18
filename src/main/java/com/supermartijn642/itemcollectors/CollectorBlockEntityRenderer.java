@@ -7,6 +7,7 @@ import com.supermartijn642.core.render.RenderUtils;
 import net.minecraft.client.renderer.SubmitNodeCollector;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.phys.AABB;
+import org.jetbrains.annotations.Nullable;
 
 import java.util.Random;
 
@@ -49,6 +50,16 @@ public class CollectorBlockEntityRenderer implements CustomBlockEntityRenderer<C
 
             poseStack.popPose();
         }
+    }
+
+    @Override
+    public boolean shouldRenderOffScreen(){
+        return true;
+    }
+
+    @Override
+    public @Nullable AABB getRenderBoundingBox(CollectorBlockEntity entity){
+        return entity.shouldShowArea() ? entity.getAffectedArea() : null;
     }
 
     public static class State {
